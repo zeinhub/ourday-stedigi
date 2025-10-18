@@ -1,0 +1,57 @@
+{
+    "groom": {
+        "name": "John Doe",
+        "nickname": "Johnny",
+        "father_name": "Richard Doe",
+        "mother_name": "Jane Doe"
+    },
+    "bride": {
+        "name": "Emily Smith",
+        "nickname": "Em",
+        "father_name": "Michael Smith",
+        "mother_name": "Sarah Smith"
+    },
+    "wedding_ceremony": {
+        "date": "2024-09-15",
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "venue": "Sunset Gardens",
+        "address": "1234 Blossom Lane, Springfield",
+        "map_link": "https://maps.example.com/sunsetgardens"
+    },
+    "wedding_reception": {
+        "date": "2024-09-15",
+        "start_time": "18:00",
+        "end_time": "22:00",
+        "venue": "Grand Ballroom",
+        "address": "5678 Celebration Ave, Springfield",
+        "map_link": "https://maps.example.com/grandballroom"
+    },
+    "media": {
+        "media1": {
+            "type": "image",
+            "url": "https://example.com/images/wedding1.jpg",
+            "description": "The happy couple at the engagement party."
+        },
+        "media2": {
+            "type": "video",
+            "url": "https://example.com/videos/wedding_highlight.mp4",
+            "description": "Highlights from our journey together."
+        }
+    },
+    "gift_details": {
+        "bank_account": [
+            {
+                "bank_name": "First National Bank",
+                "account_number": "123456789",
+                "account_holder": "John and Emily Doe"
+            },
+            {
+                "bank_name": "City Credit Union",
+                "account_number": "987654321",
+                "account_holder": "John and Emily Doe"
+            }
+        ],
+        "address": "9102 Wedding St, Springfield, 12345"
+    }
+}
